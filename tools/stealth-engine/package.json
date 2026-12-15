@@ -1,0 +1,19 @@
+{
+  "name": "casberi-stealth-engine",
+  "private": true,
+  "version": "0.1.0",
+  "description": "ERC-5564 / ERC-6538 stealth receiving (MIT, @ephmoney/stealth-receive) bundled into one script for the app's hidden web view. Scans on the phone, no server.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs --check",
+    "selftest": "node selftest.mjs"
+  },
+  "dependencies": {
+    "@ephmoney/stealth-receive": "0.5.1",
+    "viem": "2.45.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
